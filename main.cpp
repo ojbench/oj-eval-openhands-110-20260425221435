@@ -153,7 +153,7 @@ public:
     // Subtract dates: d1 - d2 (absolute difference in days)
     int operator-(const Date& other) const {
         long long days1 = toDays();
-        long long days2 = toDays();
+        long long days2 = other.toDays();
         long long diff = days1 - days2;
         return diff >= 0 ? diff : -diff;
     }
